@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <h1>Login</h1>
+    <p id="error" style="color: red; display: none;">Login Error: Try Again</p>
+    <form id="loginForm">
+        <div>
+            <label for="username">User:</label>
+            <input type="text" id="username" name="username">
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+        </div>
+        <button type="submit">Login</button>
+    </form>
+
+    <button id="continueAsGuest">Continue as Guest</button>
+
+    <p>Don't have an account? <a href="/signup">Sign Up</a></p>
+
+    <script src="../js/login.js"></script>
+</body>
+</html>

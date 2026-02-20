@@ -1,0 +1,45 @@
+<!-- todo.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Details</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="tabs">
+        <a href="../html/index.html">All Tasks</a>
+        <a href="../html/status.html" class="active">Status</a>
+        <a href="../html/categories.html">Categories</a>
+    </div>
+
+
+    <div id="todo-details">
+        
+        <p>Description: <span id="description-text"></span>
+            <button id="edit-description-button" class="edit-description-btn">Edit</button>
+        </p>
+        <div class="edit-description-container">
+            <textarea id="description-edit-area" rows="4" cols="50"></textarea>
+            <button id="save-description-button">Save</button>
+            <button id="cancel-edit-button">Cancel</button>
+        </div>
+        <p>Deadline: <span id="deadline"></span></p>
+        <p>Category: <span id="category"></span></p>
+        <p>Status: <span id="status"></span></p>
+    </div>
+
+    <h2>Comments</h2>
+    <div id="comments-list">
+        </div>
+
+    <h3>Add New Comment</h3>
+    <form id="add-comment-form">
+        <textarea id="new-comment-text" rows="4" cols="50" required></textarea><br>
+        <button type="submit">Add Comment</button>
+    </form>
+
+    <script src="/js/todo.js"></script>
+</body>
+</html>

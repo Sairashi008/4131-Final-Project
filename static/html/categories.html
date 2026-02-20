@@ -1,0 +1,89 @@
+<!-- categories.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Categories</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.0/Sortable.min.js"></script>
+</head>
+<body>
+    <div class="header-container">
+        <div class="tabs">
+              <a href="../html/index.html" class="active">All Tasks</a>
+              <a href="../html/status.html">Status</a>
+              <a href="../html/categories.html">Categories</a>
+  
+          </div>
+              <button id="logoutButton" class="logout-button">Logout</button>
+      </div>
+
+    <h1>Tasks by Category</h1>
+    <div class="category-container" id="categoryContainer">
+        </div>
+
+    <div id="addTaskModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Add New Task</h2>
+            <form id="addTaskForm">
+                <div>
+                    <label for="title">Title:</label>
+                    <input type="text" id="title" required>
+                </div>
+                <div>
+                    <label for="description">Description:</label>
+                    <textarea id="description"></textarea>
+                </div>
+                <div>
+                    <label for="deadline">Deadline (Optional):</label>
+                    <input type="datetime-local" id="deadline">
+                </div>
+                <div>
+                    <label for="categoryId">Category:</label>
+                    <select id="categoryId">
+                        <option value="">No Category</option>
+                        </select>
+                    <button type="button" id="addCategoryFormBtn">Add New Category</button>
+                </div>
+                <div id="newCategoryInputContainer" style="display:none;">
+                    <label for="newCategoryNameForm">New Category Name:</label>
+                    <input type="text" id="newCategoryNameForm">
+                    <button type="button" id="saveNewCategoryFormBtn">Save Category</button>
+                    <button type="button" id="cancelNewCategoryFormBtn">Cancel</button>
+                </div>
+                <div>
+                    <label for="status">Status:</label>
+                    <select id="status">
+                        <option value="not started">Not Started</option>
+                        <option value="in progress">In Progress</option>
+                        <option value="done">Done</option>
+                    </select>
+                </div>
+                <button type="submit">Add Task</button>
+            </form>
+        </div>
+    </div>
+
+    <h3>Task Categories</h3>
+
+    <div class="category-management">
+        <h2>Manage Categories</h2>
+        <ul id="categoryList">
+            </ul>
+        <form id="addCategoryForm">
+            <div>
+                <input type="text" id="newCategoryName" placeholder="New Category Name">
+                <button type="submit" id="addCategoryBtn">Add Category</button>
+            </div>
+        </form>
+    </div>
+
+
+
+    <script src="../js/common.js"></script>
+    <script src="../js/categories.js"></script>
+</body>
+</html>

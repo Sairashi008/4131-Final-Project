@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Tasks</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="header-container">
+      <div class="tabs">
+            <a href="../html/index.html" class="active">All Tasks</a>
+            <a href="../html/status.html">Status</a>
+            <a href="../html/categories.html">Categories</a>
+        </div>
+        <button id="logoutButton" class="logout-button">Logout</button>
+    </div>
+
+    
+
+    <h1>All Tasks</h1>
+    <ul id="allTasksList">
+        </ul>
+
+    <button id="addTaskButton">Add New Task</button>
+
+    <div id="addTaskModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Add New Task</h2>
+            <form id="addTaskForm">
+                <div>
+                    <label for="title">Title:</label>
+                    <input type="text" id="title" required>
+                </div>
+                <div>
+                    <label for="description">Description:</label>
+                    <textarea id="description"></textarea>
+                </div>
+                <div>
+                    <label for="deadline">Deadline (Optional):</label>
+                    <input type="datetime-local" id="deadline">
+                </div>
+                <div>
+                    <label for="categoryId">Category:</label>
+                    <select id="categoryId">
+                        <option value="">No Category</option>
+                        </select>
+                    <button type="button" id="addCategoryFormBtn">Add New Category</button>
+                </div>
+                <div id="newCategoryInputContainer" style="display:none;">
+                    <label for="newCategoryNameForm">New Category Name:</label>
+                    <input type="text" id="newCategoryNameForm">
+                    <button type="button" id="saveNewCategoryFormBtn">Save Category</button>
+                    <button type="button" id="cancelNewCategoryFormBtn">Cancel</button>
+                </div>
+                <div>
+                    <label for="status">Status:</label>
+                    <select id="status">
+                        <option value="not started">Not Started</option>
+                        <option value="in progress">In Progress</option>
+                        <option value="done">Done</option>
+                    </select>
+                </div>
+                <button type="submit">Add Task</button>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="../js/common.js"></script>
+    <script src="../js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!-- status.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Status</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.0/Sortable.min.js"></script>
+</head>
+<body>
+    <div class="header-container">
+        <div class="tabs">
+              <a href="../html/index.html" class="active">All Tasks</a>
+              <a href="../html/status.html">Status</a>
+              <a href="../html/categories.html">Categories</a>
+  
+          </div>
+              <button id="logoutButton" class="logout-button">Logout</button>
+      </div>
+
+    <h1>Task Status</h1>
+    <div class="status-container">
+        <div class="status-column" id="not-started-column" data-status="not started">
+            <h2>Not Started</h2>
+            <ul class="task-list">
+                </ul>
+            <button class="add-task-to-column-btn" data-status="not started">Add New Task</button>
+        </div>
+        <div class="status-column" id="in-progress-column" data-status="in progress">
+            <h2>In Progress</h2>
+            <ul class="task-list">
+                </ul>
+            <button class="add-task-to-column-btn" data-status="in progress">Add New Task</button>
+        </div>
+        <div class="status-column" id="done-column" data-status="done">
+            <h2>Done</h2>
+            <ul class="task-list">
+                </ul>
+            <button class="add-task-to-column-btn" data-status="done">Add New Task</button>
+        </div>
+    </div>
+
+    <div id="addTaskModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Add New Task</h2>
+            <form id="addTaskForm">
+                <div>
+                    <label for="title">Title:</label>
+                    <input type="text" id="title" required>
+                </div>
+                <div>
+                    <label for="description">Description:</label>
+                    <textarea id="description"></textarea>
+                </div>
+                <div>
+                    <label for="deadline">Deadline (Optional):</label>
+                    <input type="datetime-local" id="deadline">
+                </div>
+                <div>
+                    <label for="categoryId">Category:</label>
+                    <select id="categoryId">
+                        <option value="">No Category</option>
+                        </select>
+                </div>
+                <div>
+                    <label for="status">Status:</label>
+                    <select id="status">
+                        <option value="not started">Not Started</option>
+                        <option value="in progress">In Progress</option>
+                        <option value="done">Done</option>
+                    </select>
+                </div>
+                <button type="submit">Add Task</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/status.js"></script>
+</body>
+</html>
